@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Quản Lý Danh Bạ Cá Nhân</string>
+
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_dialer">Bàn phím</string>
+    <string name="nav_recents">Gần đây</string>
+    <string name="nav_contacts">Liên hệ</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <string name="cd_add_contact">Thêm liên hệ</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_edit_contact">Chỉnh sửa liên hệ</string>
+    <string name="cd_change_avatar">Đổi ảnh đại diện</string>
+    <string name="cd_selected_avatar">Ảnh đại diện đã chọn</string>
+    <string name="cd_avatar_option_take_photo">Chụp ảnh</string>
+    <string name="cd_avatar_option_pick_gallery">Chọn từ thư viện</string>
+    <string name="cd_avatar_option_remove_photo">Xóa ảnh</string>
+    <string name="cd_call_contact">Gọi liên hệ</string>
+    <string name="cd_sms_contact">Nhắn tin</string>
+    <string name="cd_email_contact">Gửi email</string>
+    <string name="cd_add_favorite">Thêm vào yêu thích</string>
+    <string name="cd_remove_favorite">Bỏ khỏi yêu thích</string>
+
+    <string name="common_save">Lưu</string>
+    <string name="common_delete">Xóa</string>
+    <string name="common_cancel">Hủy</string>
+    <string name="common_remove_photo">Xóa ảnh</string>
+    <string name="common_take_photo">Chụp ảnh</string>
+    <string name="common_choose_gallery">Chọn từ thư viện</string>
+    <string name="common_error">Đã xảy ra lỗi</string>
+    <string name="common_favorite">Yêu thích</string>
+    <string name="common_not_available">Chưa có</string>
+
+    <string name="main_title">Danh bạ của tôi</string>
+    <string name="main_subtitle">Quản lý liên hệ với giao diện gọn gàng và thao tác nhanh.</string>
+    <string name="main_search_placeholder">Tìm kiếm liên hệ</string>
+    <string name="main_contact_deleted">Đã xóa liên hệ</string>
+    <string name="main_summary_contacts">Tổng liên hệ</string>
+    <string name="main_summary_favorites">%1$d liên hệ yêu thích</string>
+    <string name="main_empty_no_contacts_title">Chưa có liên hệ nào</string>
+    <string name="main_empty_no_results_title">Không tìm thấy kết quả</string>
+    <string name="main_empty_no_contacts_message">Thêm liên hệ đầu tiên để bắt đầu quản lý danh bạ cá nhân.</string>
+    <string name="main_empty_no_results_message">Thử từ khóa khác hoặc xóa nội dung tìm kiếm hiện tại.</string>
+
+    <string name="contact_action_call">Gọi</string>
+    <string name="contact_action_sms">SMS</string>
+    <string name="contact_action_email">Email</string>
+    <string name="contact_action_delete">Xóa</string>
+    <string name="intent_choose_email_app">Chọn ứng dụng email</string>
+    <string name="sms_default_message">Xin chào!</string>
+    <string name="sms_compose_title">Soạn SMS cho %1$s</string>
+    <string name="sms_compose_to">Đến: %1$s</string>
+    <string name="sms_compose_message_label">Nội dung tin nhắn</string>
+    <string name="sms_compose_message_placeholder">Nhập nội dung bạn muốn gửi...</string>
+    <string name="sms_compose_send">Gửi</string>
+    <string name="sms_compose_cancel">Hủy</string>
+    <string name="action_sms_sent">Đã gửi tin nhắn.</string>
+    <string name="action_call_failed">Không thể thực hiện cuộc gọi.</string>
+    <string name="action_sms_failed">Không thể gửi tin nhắn.</string>
+    <string name="action_email_failed">Không thể mở ứng dụng email.</string>
+    <string name="action_permission_required_call">Cần cấp quyền gọi điện để tiếp tục.</string>
+    <string name="action_permission_required_sms">Cần cấp quyền gửi SMS để tiếp tục.</string>
+    <string name="dialer_title">Bàn phím quay số</string>
+    <string name="dialer_subtitle">Nhập số hoặc thêm nhanh vào danh bạ.</string>
+    <string name="dialer_empty_number">Chưa nhập số điện thoại.</string>
+    <string name="dialer_delete">Xóa số</string>
+    <string name="dialer_clear_all">Xóa toàn bộ số</string>
+    <string name="dialer_call">Gọi</string>
+    <string name="dialer_add_contact">Thêm liên hệ</string>
+    <string name="dialer_placeholder">Nhập số điện thoại</string>
+
+    <string name="favorites_title">Liên hệ yêu thích</string>
+    <string name="favorites_subtitle">Những người bạn liên hệ thường xuyên nhất.</string>
+    <string name="favorites_search_placeholder">Tìm trong danh sách yêu thích</string>
+    <string name="favorites_empty_title">Chưa có liên hệ yêu thích</string>
+    <string name="favorites_empty_message">Đánh dấu sao cho những liên hệ quan trọng để truy cập nhanh hơn.</string>
+
+    <string name="recents_title">Tương tác gần đây</string>
+    <string name="recents_subtitle">Theo dõi các liên hệ bạn vừa gọi, nhắn tin hoặc gửi email.</string>
+    <string name="recents_search_placeholder">Tìm trong liên hệ gần đây</string>
+    <string name="recents_empty_title">Chưa có hoạt động gần đây</string>
+    <string name="recents_empty_message">Lịch sử tương tác sẽ xuất hiện sau khi bạn liên hệ với ai đó.</string>
+
+    <string name="recents_action_add_contact">Thêm liên hệ</string>
+    <string name="recents_action_remove">Xoá khỏi gần đây</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_hero_title">Tùy chỉnh trải nghiệm theo cách bạn muốn</string>
+    <string name="settings_hero_subtitle">Chọn giao diện và ngôn ngữ phù hợp ngay trong ứng dụng.</string>
+    <string name="settings_dark_mode_title">Chế độ tối</string>
+    <string name="settings_dark_mode_description">Chuyển nhanh giữa giao diện sáng và tối.</string>
+    <string name="settings_language_title">Ngôn ngữ</string>
+    <string name="settings_language_description">Áp dụng ngay cho toàn bộ màn hình.</string>
+    <string name="settings_app_info_title">Thông tin ứng dụng</string>
+    <string name="settings_version_format">Phiên bản %1$s</string>
+    <string name="settings_language_dialog_title">Chọn ngôn ngữ</string>
+    <string name="settings_close">Đóng</string>
+    <string name="language_english">Tiếng Anh</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+
+    <string name="add_contact_title">Liên hệ mới</string>
+    <string name="edit_contact_title">Chỉnh sửa liên hệ</string>
+    <string name="add_contact_subtitle">Lưu thông tin rõ ràng để tìm kiếm và liên hệ nhanh hơn.</string>
+    <string name="avatar_sheet_title">Ảnh đại diện</string>
+    <string name="avatar_hint">Chạm vào ảnh để thay đổi.</string>
+    <string name="field_name_label">Họ và tên</string>
+    <string name="field_name_placeholder">Nhập tên liên hệ</string>
+    <string name="field_phone_label">Số điện thoại</string>
+    <string name="field_phone_placeholder">Nhập số điện thoại</string>
+    <string name="field_email_label">Email</string>
+    <string name="field_email_placeholder">Nhập địa chỉ email</string>
+    <string name="field_optional">Không bắt buộc</string>
+    <string name="favorite_toggle_label">Đánh dấu yêu thích</string>
+    <string name="save_contact">Lưu liên hệ</string>
+    <string name="save_contact_changes">Lưu thay đổi</string>
+    <string name="validation_name_required">Tên là bắt buộc.</string>
+    <string name="validation_phone_required">Số điện thoại là bắt buộc.</string>
+    <string name="validation_email_invalid">Email không hợp lệ.</string>
+    <string name="contact_saved">Đã lưu liên hệ</string>
+    <string name="contact_save_failed">Lưu liên hệ thất bại. Vui lòng thử lại.</string>
+    <string name="contact_load_failed">Không thể tải dữ liệu liên hệ.</string>
+    <string name="contact_not_found">Không tìm thấy liên hệ.</string>
+
+    <string name="detail_title">Chi tiết liên hệ</string>
+    <string name="detail_primary_info">Thông tin chính</string>
+    <string name="detail_phone_label">Số điện thoại</string>
+    <string name="detail_email_label">Email</string>
+    <string name="detail_edit">Chỉnh sửa liên hệ</string>
+    <string name="detail_remove_favorite">Bỏ khỏi yêu thích</string>
+    <string name="detail_add_favorite">Thêm vào yêu thích</string>
+    <string name="detail_contact_missing">Không tìm thấy liên hệ</string>
+    <string name="detail_back_to_list">Về danh sách</string>
+    <string name="detail_share_actions_title">Chia sẻ và tiện ích</string>
+    <string name="detail_share_contact">Chia sẻ liên hệ</string>
+    <string name="detail_share_qr">Chia sẻ bằng QR</string>
+    <string name="detail_copy_phone">Sao chép số</string>
+    <string name="detail_phone_copied">Đã sao chép số điện thoại.</string>
+    <string name="detail_share_failed">Không thể chia sẻ liên hệ.</string>
+</resources>
